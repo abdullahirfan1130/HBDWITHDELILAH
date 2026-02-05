@@ -1,0 +1,133 @@
+:root{
+  --bg1:#07142a;
+  --bg2:#0b2b46;
+  --accent:#4da6ff;
+  --card:#071a2a;
+  --muted:#9fb8d6;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+  font-family:'Poppins',sans-serif;
+  color:#e8f3ff;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:32px;
+  background:
+    radial-gradient(circle at 10% 20%, rgba(77,166,255,.08), transparent 6%),
+    linear-gradient(180deg,var(--bg1),var(--bg2));
+}
+
+.app{
+  width:100%;
+  max-width:1050px;
+  padding:26px;
+  border-radius:20px;
+  background:rgba(255,255,255,.03);
+  box-shadow:0 10px 30px rgba(0,0,0,.6);
+  position:relative;
+}
+
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:20px;
+}
+
+.logo{
+  width:56px;height:56px;
+  border-radius:14px;
+  display:flex;align-items:center;justify-content:center;
+  background:var(--accent);
+  font-family:'Great Vibes';
+  font-size:22px;
+}
+
+nav a{
+  color:var(--muted);
+  text-decoration:none;
+  margin-left:14px;
+  font-weight:600;
+}
+nav a.active{color:var(--accent)}
+
+.card{
+  display:grid;
+  grid-template-columns:1fr 380px;
+  gap:24px;
+}
+
+.wish{
+  padding:28px;
+  border-radius:16px;
+  background:rgba(255,255,255,.03);
+}
+
+.wish h2{
+  font-family:'Great Vibes';
+  font-size:58px;
+}
+
+.muted{color:var(--muted)}
+
+.actions{margin-top:18px;display:flex;gap:10px}
+
+button{
+  padding:10px 14px;
+  border:none;
+  border-radius:12px;
+  background:var(--accent);
+  cursor:pointer;
+  font-weight:600;
+}
+
+.visual{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+}
+
+.card-img{
+  width:280px;height:180px;
+  overflow:hidden;
+  border-radius:14px;
+}
+.card-img img{width:100%;height:100%;object-fit:cover}
+
+.page{display:none;padding:18px}
+
+.cookie{font-size:90px;cursor:pointer}
+
+.memory-grid{
+  display:grid;
+  grid-template-columns:repeat(4,70px);
+  gap:10px;
+  margin-top:14px;
+}
+.card-tile{
+  width:70px;height:70px;
+  background:#123;
+  border-radius:10px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:28px;
+  cursor:pointer;
+}
+
+.letter-box{
+  max-width:720px;
+  margin:auto;
+  font-family:'Great Vibes';
+  font-size:28px;
+  line-height:1.7;
+}
+
+#confetti{
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+}

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Birthday — A Special Page</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="app">
+
+    <header>
+      <div class="brand">
+        <div class="logo">❤</div>
+        <h1>Happy Birthday</h1>
+      </div>
+
+      <nav>
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#cookies" class="nav-link">Cookies</a>
+        <a href="#memory" class="nav-link">Memory</a>
+        <a href="#letter" class="nav-link">Letter</a>
+        <a href="#" id="download-btn">Download</a>
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- HOME -->
+      <section class="card" id="home">
+        <div class="wish">
+          <h2>Happy Birthday, Kimmy🎂</h2>
+          <p>I built this little website only for you. Click around, play the games, read my letter, and smile. Every part is made with love ❤️</p>
+
+          <div class="actions">
+            <button onclick="location.hash='#cookies'">Play Cookie Game</button>
+            <button onclick="location.hash='#memory'">Memory Game</button>
+            <button onclick="location.hash='#letter'">Read My Letter</button>
+          </div>
+
+          <div class="love">Forever yours — Abdullah ❤️</div>
+          
+        </div>
+
+        <aside class="visual">
+          <div class="card-img">
+            <img src="IMG_20251114_194135_258.jpg" alt="cute puppy">
+          </div>
+          <div class="caption">Because you love puppies 🐶</div>
+        </aside>
+      </section>
+
+
+      <!-- COOKIE GAME -->
+      <section class="page" id="cookies">
+        <h2 class="title">Cookie Clicker 🍪</h2>
+        <p class="muted">Tap the cookie. Reach 18 points for a surprise!</p>
+
+        <div class="center">
+          <div id="cookie" class="cookie">🍪</div>
+          <div class="score">Score: <span id="score">0</span></div>
+          <button id="reset">Reset</button>
+        </div>
+      </section>
+
+
+      <!-- MEMORY GAME -->
+      <section class="page" id="memory">
+        <h2 class="title">Memory Match 💙</h2>
+        <p class="muted">Match the hearts and cookies!</p>
+
+        <div class="memory-grid" id="memory-grid"></div>
+      </section>
+
+
+      <!-- LETTER -->
+      <section class="page" id="letter">
+        <div class="letter-box">
+          Kimmy My love,<br><br>
+          From the day you came into my life, everything feels brighter and warmer. Your smile is my favorite place, your voice is my peace although i never heard it but still, and your happiness is all I ever wish for.<br><br>
+          I made this little website just for you so you can feel how special you are to me. Every click, every color, every game — it’s all my heart saying "I love you."<br><br>
+          Thank you for being my best friend, my comfort, and my forever person.<br><br>
+          Happy Birthday, my princess. May your life be filled with endless smiles, cookies, puppies, and us together always. ❤️<br><br>
+          — Abdullah
+        </div>
+      </section>
+
+    </main>
+
+    <canvas id="confetti"></canvas>
+
+  </div>
+
+  <!-- External JS -->
+  <script src="script.js"></script>
+</body>
+</html>
